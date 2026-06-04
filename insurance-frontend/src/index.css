@@ -1,0 +1,6 @@
+body {
+  background: linear-gradient(135deg, #E3F2FD 0%, #BBDEFB 50%, #E3F2FD 100%);
+  min-height: 100vh;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
